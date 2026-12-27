@@ -4,6 +4,21 @@
 
 ---
 
+## 實驗成果搶先看（Results Showcase）
+
+在 3 台完全未見測試車（41 幀、跨 34 組實驗共 1,394 幀標準化評估）中：
+* **最佳單組精度**：`v13_2`（SOMP + `model_v5_2d` ViT-Tiny）達 **Mean IoU `0.6332`**、`v15_3`（MUSIC + `model_v6` SegFormer）達 **`0.6320`**。
+* **最穩健通用架構**：`model_v2` 跨 4 種 AoA 均分 **`0.6186`** 奪冠；`model_v6` 跨 4 種 AoA 均分 **`0.6152`** 且**四種 AoA 全數突破 0.60**。
+* **最佳前端訊號處理**：**SOMP（Top-25%，每幀僅約 66.5 點）** 以約 1/4 點數在跨 8 模型均分（**`0.6115`**）顯著領先 MUSIC（`0.5787`）、Capon（`0.5712`）與 Bartlett（`0.5654`）。
+
+| `v15_2`（SOMP + `model_v6`）`car07` 預測對照 | `v15_2`（SOMP + `model_v6`）`car37` 預測對照 |
+| :---: | :---: |
+| ![v15_2 car07](results/gifs/v15_2_SOMP_Model6_car07.gif) | ![v15_2 car37](results/gifs/v15_2_SOMP_Model6_car37.gif) |
+
+> 完整 34 組數據排行榜、CSV 總表、分析圖表與更多動態 GIF 請參閱 **[`results/README.md`](results/README.md)** 與 **[`results/benchmark_summary_34runs.csv`](results/benchmark_summary_34runs.csv)**。
+
+---
+
 ## 一、 專案目錄結構與檔案說明
 
 ```text
@@ -16,7 +31,13 @@
 ├── version_record.txt             # 實驗版本紀錄（v1 ~ v15，涵蓋各 AoA × 模型組合）
 │
 ├── matlab/
+│   ├── README.md                  # MATLAB 版本需求、資料位置、參數修改與使用教學
 │   └── plot_carandpointcloud_v3.m # 【MATLAB 最終版】TI AWR2243 192 通道訊號處理（Doppler + MAD + Top-P% + Capon/OMP/MUSIC/Bartlett）
+├── results/                       # 【公開成果展示】34 組基準數據 CSV、分析圖表與預測對照 GIF（詳見 results/README.md）
+│   ├── README.md                  # 成果圖文總覽與量化數據排行榜
+│   ├── benchmark_summary_34runs.csv # 34 組標準化實驗完整數據表
+│   ├── charts/                    # 精選代表性實驗分析圖與 TP/FP/FN 誤差疊圖
+│   └── gifs/                      # 獨立測試車動態預測對照 GIF 動畫
 │
 ├── model_v1.py                    # 【核心共用 + v1】DEFAULT_CONFIG、.mat 讀取、3D 體素化、損失函數、指標與 v1 網路
 ├── model_v2.py                    # 【模型 v2】DSConv3d + DepthCollapse-Attention Bridge + 2D UpConv
