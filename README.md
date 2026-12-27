@@ -15,7 +15,9 @@
 | :---: | :---: |
 | ![v15_2 car07](results/gifs/v15_2_SOMP_Model6_car07.gif) | ![v15_2 car37](results/gifs/v15_2_SOMP_Model6_car37.gif) |
 
-> 完整 34 組數據排行榜、CSV 總表、分析圖表與更多動態 GIF 請參閱 **[`results/README.md`](results/README.md)** 與 **[`results/benchmark_summary_34runs.csv`](results/benchmark_summary_34runs.csv)**。
+![Version Progression and 34-Run Ranking](results/charts/01_version_progression_and_32_ranking.png)
+
+> 完整 34 組數據排行榜、CSV 總表、最新分析圖表（含 `4×8` 熱力矩陣、統計檢定、誤差歸因與 TP/FP/FN 疊圖）與更多動態 GIF 請參閱 **[`results/README.md`](results/README.md)** 與 **[`results/benchmark_summary_34runs.csv`](results/benchmark_summary_34runs.csv)**。
 
 ---
 

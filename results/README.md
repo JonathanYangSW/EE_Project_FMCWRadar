@@ -66,22 +66,28 @@
 
 ---
 
-## 三、 實驗分析圖表與誤差疊圖
+## 三、 最新 34 組實驗分析圖表與誤差疊圖（含完整 `v13` 與 `v15`）
 
-### 1. 整體效能總覽與 AoA / 模型比較
-![Overall Benchmark](charts/Overall.png)
+### 1. 版本演進與全 34 組標準化實驗完整排名
+![Version Progression and 34-Run Ranking](charts/01_version_progression_and_32_ranking.png)
 
-| 四種 AoA 演算法表現比較 | 多代神經網路架構表現比較 |
+### 2. `4 AoA × 8 Model` 熱力矩陣、質心偏移與二因子變異數分解
+![AoA x Model Heatmap and ANOVA](charts/02_aoa_x_model_4x7_heatmap_and_anova.png)
+
+### 3. 前端 AoA 統計檢定與多代模型架構比較
+
+| 前端四種 AoA 演算法統計比較 | 九種深度神經網路架構綜合比較 |
 | :---: | :---: |
-| ![AoA Comparison](charts/AoA_compression.png) | ![Model Comparison](charts/NeuralNetword_compression.png) |
+| ![AoA Statistical Comparison](charts/03_aoa_statistical_comparison_7models.png) | ![Model Architecture Comparison](charts/04_model_architecture_comparison_all9.png) |
 
-### 2. 誤差歸因分析：IoU 與質心偏移高度負相關
+### 4. 誤差歸因分析與訓練收斂動態
 實驗顯示超過 98% 的測試影格皆能生成單一完整的車身輪廓（平均實心度 > 0.95），主要 IoU 損失並非來自車身破碎，而是來自雷達與光學相機間缺乏外參標定板所殘留之空間質心偏移（約 75～110 px）：
 
-![IoU vs Centroid Shift](charts/IoU_CentroidShift.png)
+![Error Attribution and Training Dynamics](charts/05_error_attribution_and_training_dynamics.png)
 
-### 3. 跨版本 TP / FP / FN 誤差疊圖（綠 = TP、紅 = FP、藍 = FN）
+### 5. 跨版本 TP / FP / FN 誤差疊圖（綠 = TP、紅 = FP、藍 = FN）
+![Visual TP/FP/FN Overlays v7.4 to v15](charts/06_visual_tp_fp_fn_overlays_v74_to_v15.png)
 
-| 測試車 `car07` | 測試車 `car16`（遠距小車） | 測試車 `car37` |
+| 測試車 `car07`（全 34 組） | 測試車 `car16`（遠距小車，全 34 組） | 測試車 `car37`（全 34 組） |
 | :---: | :---: | :---: |
-| ![compare car07](charts/compare_car07_top24.png) | ![compare car16](charts/compare_car16_top24.png) | ![compare car37](charts/compare_car37_top24.png) |
+| ![compare car07](charts/compare_car07.png) | ![compare car16](charts/compare_car16.png) | ![compare car37](charts/compare_car37.png) |
