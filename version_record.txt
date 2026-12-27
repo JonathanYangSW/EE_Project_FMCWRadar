@@ -1,0 +1,37 @@
+v1 Barlett
+v2 COPON 30dB
+v3 COPON 25dB
+v4 MUSIC 25dB
+v5 new test
+v6 COPON 20dB new
+v6.1 model v2 libhter model bridge changed
+v6.2 model v3 decouple model 150 epoch
+v6.21 model v3 300 epoch
+v7 COPON dooplerFFT full distance top10 model1
+v7.1 copon top 15 model3
+v7.2 copon top10 model 3 Xdirection repare car 07 16 wrong
+v7.3 copon top10 model 3.1 Xdirection repare 
+v7.31 7.3with predict.py have csv record
+v7.21 7.2with predict.py have csv record
+v7.41 capon top10 model 1
+v7.42 capon top10 model 2
+v7.43 capon top10 model 3
+v7.44 capon top10 model 3.1
+v8.1 somp top25 model1
+v8.2 somp top25 model2
+v8.3 somp top25 model3
+v8.4 somp top25 model3.1
+v9.1 music top10 model1
+v9.2 music model2
+v9.3 music model3
+v9.4 music model3.1
+v10.1 bartlett top10 model1
+v10.2 bartlett model 2 
+v10.3 bartlett model 3
+v10.4 bartlett mode 3.1
+以下版本皆按照capon somp music bartlett的順序訓練每一個model的小版本，使用資料等同7.4 8 9 10使用的資料
+v11 modelv4 ViT+CNN
+v12 model 3.1 
+v13 model 5 2d 
+v14 model 5 3d
+v15 model 6
