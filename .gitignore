@@ -11,6 +11,7 @@ __pycache__/
 
 # Datasets, model weights & inference outputs (too large / private)
 data/
+matlab/raw_data/
 checkpoints/
 predictions/
 *.pth
